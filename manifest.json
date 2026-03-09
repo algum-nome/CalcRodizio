@@ -1,0 +1,16 @@
+{
+"name": "Calculadora de Rodízio",
+"short_name": "Rodízio",
+"start_url": "index.html",
+"display": "standalone",
+"background_color": "#000000",
+"theme_color": "#ffc107",
+"orientation": "portrait",
+"icons": [
+{
+"src": "icon.png",
+"sizes": "192x192",
+"type": "image/png"
+}
+]
+}
